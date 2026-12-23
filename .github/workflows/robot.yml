@@ -1,0 +1,7 @@
+name: mon-robot
+on: push
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Bonjour, je controle ton code"
