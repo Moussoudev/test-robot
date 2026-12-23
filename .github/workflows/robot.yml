@@ -4,4 +4,6 @@ jobs:
   verifier:
     runs-on: ubuntu-latest
     steps:
+      - run: echo "etape 1"
       - run: exit 1
+      - run: echo "etape 3"
